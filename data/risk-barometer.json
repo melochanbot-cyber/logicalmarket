@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:07:43Z",
+  "updatedAt": "2026-11-30T03:12:57Z",
   "barometers": {
     "gold": {
       "score": 30,
@@ -10,7 +10,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "Price at 76th percentile (5yr)"
+          "detail": "Price at 77th percentile (5yr)"
         },
         {
           "name": "Real Yields Surge",
@@ -24,21 +24,21 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-9.4% above 50-day MA"
+          "detail": "-8.4% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "+3.9% vs 200-MA, rising"
+          "detail": "+4.0% vs 200-MA, rising"
         },
         {
           "name": "Volatility Extreme",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "20-day volatility: 5.08%"
+          "detail": "20-day volatility: 5.20%"
         }
       ],
       "recommendation": "Normal conditions. Maintain trend-following positions."
@@ -157,7 +157,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "BTC: -28.8%, NDX: -9.2%"
+          "detail": "BTC: -28.9%, NDX: -9.2%"
         },
         {
           "name": "Drawdown from ATH",
