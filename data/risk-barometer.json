@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:03:28Z",
+  "updatedAt": "2026-12-13T19:23:25Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -136,28 +136,28 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-31.4% vs 200-day MA"
+          "detail": "-31.3% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": true,
           "points": 25,
           "maxPoints": 25,
-          "detail": "30-day volatility: 12.75%"
+          "detail": "30-day volatility: 12.66%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -12.7%, 30d: -29.8%"
+          "detail": "60d gain: -15.2%, 30d: -25.3%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "BTC: -41.3%, NDX: -11.1%"
+          "detail": "BTC: -41.7%, NDX: -11.1%"
         },
         {
           "name": "Drawdown from ATH",
