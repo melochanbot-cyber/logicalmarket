@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:25:28Z",
+  "updatedAt": "2026-12-15T11:12:23Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -24,7 +24,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-5.0% above 50-day MA"
+          "detail": "-5.1% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
@@ -52,7 +52,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 24.6 (threshold: 25)"
+          "detail": "VIX at 24.0 (threshold: 25)"
         },
         {
           "name": "Yield Curve",
@@ -73,7 +73,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "VIX 1-week change: +13.6%"
+          "detail": "VIX 1-week change: +3.2%"
         },
         {
           "name": "Market Breadth",
@@ -94,7 +94,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 24.6"
+          "detail": "VIX at 24.0"
         },
         {
           "name": "MA Overextension",
@@ -136,35 +136,35 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-36.4% vs 200-day MA"
+          "detail": "-34.6% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": true,
           "points": 25,
           "maxPoints": 25,
-          "detail": "30-day volatility: 13.23%"
+          "detail": "30-day volatility: 13.11%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -15.1%, 30d: -31.9%"
+          "detail": "60d gain: -15.1%, 30d: -30.0%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "BTC: -45.7%, NDX: -14.1%"
+          "detail": "BTC: -44.2%, NDX: -14.1%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-54.4% from all-time high"
+          "detail": "-53.2% from all-time high"
         }
       ],
       "recommendation": "Elevated risk. Consider taking profits on leveraged positions."
