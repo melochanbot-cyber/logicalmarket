@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:40:11Z",
+  "updatedAt": "2026-12-17T18:51:07Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -24,21 +24,21 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-5.5% above 50-day MA"
+          "detail": "-4.6% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "+5.6% vs 200-MA, rising"
+          "detail": "+5.5% vs 200-MA, rising"
         },
         {
           "name": "Volatility Extreme",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "20-day volatility: 2.31%"
+          "detail": "20-day volatility: 2.32%"
         }
       ],
       "recommendation": "Normal conditions. Maintain trend-following positions."
@@ -52,7 +52,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 21.3 (threshold: 25)"
+          "detail": "VIX at 20.5 (threshold: 25)"
         },
         {
           "name": "Yield Curve",
@@ -66,21 +66,21 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "-3.5% vs 200-day MA"
+          "detail": "-2.7% vs 200-day MA"
         },
         {
           "name": "Hedging Surge",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "VIX 1-week change: +2.6%"
+          "detail": "VIX 1-week change: -1.3%"
         },
         {
           "name": "Market Breadth",
           "triggered": false,
           "points": 0,
           "maxPoints": 10,
-          "detail": "NDX-SPX divergence: +2.2%"
+          "detail": "NDX-SPX divergence: +2.6%"
         }
       ],
       "recommendation": "Normal market conditions. Continue systematic strategies."
@@ -94,14 +94,14 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 21.3"
+          "detail": "VIX at 20.5"
         },
         {
           "name": "MA Overextension",
           "triggered": false,
           "points": 0,
           "maxPoints": 25,
-          "detail": "-4.6% vs 200-day MA"
+          "detail": "-3.5% vs 200-day MA"
         },
         {
           "name": "Rate Surge",
@@ -115,20 +115,20 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "60d: -9.7%, 30d: -0.9%"
+          "detail": "60d: -9.7%, 30d: +0.2%"
         },
         {
           "name": "Volatility Spike",
           "triggered": false,
           "points": 0,
           "maxPoints": 10,
-          "detail": "20-day vol: 2.38%"
+          "detail": "20-day vol: 2.42%"
         }
       ],
       "recommendation": "Normal conditions for growth/tech."
     },
     "bitcoin": {
-      "score": 50,
+      "score": 35,
       "level": "CAUTION",
       "signals": [
         {
@@ -136,35 +136,35 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-34.4% vs 200-day MA"
+          "detail": "-33.2% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": true,
           "points": 25,
           "maxPoints": 25,
-          "detail": "30-day volatility: 13.34%"
+          "detail": "30-day volatility: 13.28%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -22.5%, 30d: -28.0%"
+          "detail": "60d gain: -22.5%, 30d: -26.7%"
         },
         {
           "name": "Risk-Off Correlation",
-          "triggered": true,
-          "points": 15,
+          "triggered": false,
+          "points": 0,
           "maxPoints": 15,
-          "detail": "BTC: -44.6%, NDX: -10.5%"
+          "detail": "BTC: -43.6%, NDX: -9.5%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-53.2% from all-time high"
+          "detail": "-52.4% from all-time high"
         }
       ],
       "recommendation": "Elevated risk. Consider taking profits on leveraged positions."
