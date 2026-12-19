@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:27:20Z",
+  "updatedAt": "2026-12-19T01:03:32Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -136,35 +136,35 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-33.7% vs 200-day MA"
+          "detail": "-33.0% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": true,
           "points": 25,
           "maxPoints": 25,
-          "detail": "30-day volatility: 13.35%"
+          "detail": "30-day volatility: 13.31%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -23.7%, 30d: -26.1%"
+          "detail": "60d gain: -23.7%, 30d: -25.3%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "BTC: -44.9%, NDX: -8.1%"
+          "detail": "BTC: -44.3%, NDX: -8.1%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-52.8% from all-time high"
+          "detail": "-52.3% from all-time high"
         }
       ],
       "recommendation": "Elevated risk. Consider taking profits on leveraged positions."
