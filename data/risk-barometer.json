@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:57:15Z",
+  "updatedAt": "2026-12-22T03:06:57Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -24,21 +24,21 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-6.4% above 50-day MA"
+          "detail": "-6.3% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "+5.4% vs 200-MA, rising"
+          "detail": "+5.5% vs 200-MA, rising"
         },
         {
           "name": "Volatility Extreme",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "20-day volatility: 2.08%"
+          "detail": "20-day volatility: 2.11%"
         }
       ],
       "recommendation": "Normal conditions. Maintain trend-following positions."
@@ -136,35 +136,35 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-34.7% vs 200-day MA"
+          "detail": "-33.7% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": true,
           "points": 25,
           "maxPoints": 25,
-          "detail": "30-day volatility: 13.30%"
+          "detail": "30-day volatility: 13.25%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -27.5%, 30d: -26.7%"
+          "detail": "60d gain: -27.5%, 30d: -25.5%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "BTC: -44.7%, NDX: -6.7%"
+          "detail": "BTC: -43.8%, NDX: -6.7%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-53.7% from all-time high"
+          "detail": "-53.0% from all-time high"
         }
       ],
       "recommendation": "Elevated risk. Consider taking profits on leveraged positions."
