@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T15:10:19Z",
+  "updatedAt": "2026-12-28T01:57:58Z",
   "barometers": {
     "gold": {
-      "score": 0,
+      "score": 15,
       "level": "LOW",
       "signals": [
         {
@@ -24,21 +24,21 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-5.2% above 50-day MA"
+          "detail": "-5.5% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
-          "triggered": false,
-          "points": 0,
+          "triggered": true,
+          "points": 15,
           "maxPoints": 15,
-          "detail": "+5.2% vs 200-MA, falling"
+          "detail": "+5.3% vs 200-MA, rising"
         },
         {
           "name": "Volatility Extreme",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "20-day volatility: 1.78%"
+          "detail": "20-day volatility: 1.80%"
         }
       ],
       "recommendation": "Normal conditions. Maintain trend-following positions."
@@ -136,7 +136,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-27.1% vs 200-day MA"
+          "detail": "-28.6% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
@@ -150,21 +150,21 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -29.1%, 30d: -16.1%"
+          "detail": "60d gain: -29.1%, 30d: -17.7%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "BTC: -36.0%, NDX: -6.3%"
+          "detail": "BTC: -37.2%, NDX: -6.3%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-48.6% from all-time high"
+          "detail": "-49.6% from all-time high"
         }
       ],
       "recommendation": "Elevated risk. Consider taking profits on leveraged positions."
