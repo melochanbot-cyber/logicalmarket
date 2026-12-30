@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:30:32Z",
+  "updatedAt": "2026-12-30T10:25:28Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -10,7 +10,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "Price at 74th percentile (5yr)"
+          "detail": "Price at 73th percentile (5yr)"
         },
         {
           "name": "Real Yields Surge",
@@ -24,14 +24,14 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-6.7% above 50-day MA"
+          "detail": "-6.6% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "+5.8% vs 200-MA, rising"
+          "detail": "+5.9% vs 200-MA, rising"
         },
         {
           "name": "Volatility Extreme",
@@ -52,7 +52,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 15.6 (threshold: 25)"
+          "detail": "VIX at 15.7 (threshold: 25)"
         },
         {
           "name": "Yield Curve",
@@ -73,7 +73,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "VIX 1-week change: -10.6%"
+          "detail": "VIX 1-week change: -7.6%"
         },
         {
           "name": "Market Breadth",
@@ -94,7 +94,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 15.6"
+          "detail": "VIX at 15.7"
         },
         {
           "name": "MA Overextension",
@@ -128,46 +128,46 @@
       "recommendation": "Normal conditions for growth/tech."
     },
     "bitcoin": {
-      "score": 35,
-      "level": "CAUTION",
+      "score": 10,
+      "level": "LOW",
       "signals": [
         {
           "name": "MA Overextension",
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-29.1% vs 200-day MA"
+          "detail": "-28.6% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
-          "triggered": true,
-          "points": 25,
+          "triggered": false,
+          "points": 0,
           "maxPoints": 25,
-          "detail": "30-day volatility: 8.76%"
+          "detail": "30-day volatility: 7.67%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -29.8%, 30d: -18.8%"
+          "detail": "60d gain: -29.4%, 30d: -18.4%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "BTC: -37.6%, NDX: -9.2%"
+          "detail": "BTC: -37.9%, NDX: -9.2%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-50.1% from all-time high"
+          "detail": "-49.8% from all-time high"
         }
       ],
-      "recommendation": "Elevated risk. Consider taking profits on leveraged positions."
+      "recommendation": "Normal crypto conditions. Maintain positions."
     }
   }
 }
