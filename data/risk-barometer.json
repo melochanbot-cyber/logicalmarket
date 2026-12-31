@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:34:49Z",
+  "updatedAt": "2026-12-31T01:17:59Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -24,7 +24,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "-7.4% above 50-day MA"
+          "detail": "-7.7% above 50-day MA"
         },
         {
           "name": "DXY Breakout",
@@ -38,7 +38,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "20-day volatility: 2.21%"
+          "detail": "20-day volatility: 2.24%"
         }
       ],
       "recommendation": "Normal conditions. Maintain trend-following positions."
@@ -52,7 +52,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 17.3 (threshold: 25)"
+          "detail": "VIX at 16.8 (threshold: 25)"
         },
         {
           "name": "Yield Curve",
@@ -73,7 +73,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "VIX 1-week change: +1.7%"
+          "detail": "VIX 1-week change: -1.1%"
         },
         {
           "name": "Market Breadth",
@@ -94,14 +94,14 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "VIX at 17.2"
+          "detail": "VIX at 16.8"
         },
         {
           "name": "MA Overextension",
           "triggered": false,
           "points": 0,
           "maxPoints": 25,
-          "detail": "-2.6% vs 200-day MA"
+          "detail": "-2.5% vs 200-day MA"
         },
         {
           "name": "Rate Surge",
@@ -115,14 +115,14 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 15,
-          "detail": "60d: -11.9%, 30d: +1.5%"
+          "detail": "60d: -11.9%, 30d: +1.7%"
         },
         {
           "name": "Volatility Spike",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "20-day vol: 2.81%"
+          "detail": "20-day vol: 2.82%"
         }
       ],
       "recommendation": "Normal conditions for growth/tech."
@@ -136,35 +136,35 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-29.1% vs 200-day MA"
+          "detail": "-24.5% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": false,
           "points": 0,
           "maxPoints": 25,
-          "detail": "30-day volatility: 7.67%"
+          "detail": "30-day volatility: 7.76%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -29.4%, 30d: -19.0%"
+          "detail": "60d gain: -29.4%, 30d: -13.7%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "BTC: -38.3%, NDX: -10.5%"
+          "detail": "BTC: -34.3%, NDX: -10.4%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-50.2% from all-time high"
+          "detail": "-46.9% from all-time high"
         }
       ],
       "recommendation": "Normal crypto conditions. Maintain positions."
