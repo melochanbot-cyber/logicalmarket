@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:42:26Z",
+  "updatedAt": "2027-01-01T02:30:55Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -136,7 +136,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-27.8% vs 200-day MA"
+          "detail": "-27.7% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
@@ -150,7 +150,7 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -30.6%, 30d: -16.6%"
+          "detail": "60d gain: -30.6%, 30d: -16.5%"
         },
         {
           "name": "Risk-Off Correlation",
