@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:10:30Z",
+  "updatedAt": "2027-01-02T01:59:00Z",
   "barometers": {
     "gold": {
       "score": 15,
@@ -136,35 +136,35 @@
           "triggered": false,
           "points": 0,
           "maxPoints": 30,
-          "detail": "-28.9% vs 200-day MA"
+          "detail": "-30.6% vs 200-day MA"
         },
         {
           "name": "Volatility Extreme",
           "triggered": false,
           "points": 0,
           "maxPoints": 25,
-          "detail": "30-day volatility: 4.55%"
+          "detail": "30-day volatility: 4.54%"
         },
         {
           "name": "Momentum Exhaustion",
           "triggered": false,
           "points": 0,
           "maxPoints": 20,
-          "detail": "60d gain: -39.0%, 30d: -8.5%"
+          "detail": "60d gain: -39.0%, 30d: -10.7%"
         },
         {
           "name": "Risk-Off Correlation",
           "triggered": true,
           "points": 15,
           "maxPoints": 15,
-          "detail": "BTC: -37.6%, NDX: -11.1%"
+          "detail": "BTC: -39.1%, NDX: -11.1%"
         },
         {
           "name": "Drawdown from ATH",
           "triggered": true,
           "points": 10,
           "maxPoints": 10,
-          "detail": "-50.2% from all-time high"
+          "detail": "-51.4% from all-time high"
         }
       ],
       "recommendation": "Normal crypto conditions. Maintain positions."
